@@ -1,4 +1,4 @@
-**Python library scikit will be used here for doing all practicals **
+> Python library scikit will be used here for doing all practicals
 
 ###Module 1
 * The Motivation & Applications of Machine Learning
