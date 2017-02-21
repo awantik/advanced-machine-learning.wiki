@@ -2,7 +2,6 @@
 
 ###Module 1
 * The Motivation & Applications of Machine Learning
-* The Logistics of the Class
 * The Definition of Machine Learning
 * The Overview of Supervised Learning
 * The Overview of Learning Theory
